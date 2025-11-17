@@ -1,0 +1,7 @@
+Comparison,p_value,Cliffs_delta,Effect_size,Significant
+1 pic vs 2 pics,0.2863205967930592,-0.1111111111111111,negligible,No
+1 pic vs 3 pics,0.40694121691803053,0.012345679012345678,negligible,No
+1 pic vs 5 pics,0.7222829627161922,-0.037037037037037035,negligible,No
+2 pics vs 3 pics,0.07556056752594133,0.20987654320987653,small,No
+2 pics vs 5 pics,0.07556056752594133,0.16049382716049382,small,No
+3 pics vs 5 pics,1,-0.037037037037037035,negligible,No

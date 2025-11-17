@@ -1,0 +1,5 @@
+"rank","setup","model","strategy","Overall_RMSLE","Overall_sMAPE","Overall_MAE","dataset"
+"1st (Human)","Human","Human Nutritionist","professional_assessment",0.175922723065011,12.9994332253364,13.7035714285714,"sofia_food (7 dishes, 17-23)"
+"3rd","HQ+Desc","openai/gpt-5-chat","with_description",0.439798818335273,26.7609063291665,22.64328125,"sofia_food (16 dishes with ingredients)"
+"2nd (Best AI)","HQ","openai/gpt-5-chat","baseline",0.443198315088162,29.1647819518626,23.2833695652174,"sofia_food (22 dishes)"
+"4th","Nutrition5k","openai/gpt-5-chat","comparative_anchoring",0.527880663349456,46.7654555678024,35.594815805,"nutrition5k_rgb (50 dishes)"

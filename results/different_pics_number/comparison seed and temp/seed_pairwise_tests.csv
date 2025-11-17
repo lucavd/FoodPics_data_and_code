@@ -1,0 +1,4 @@
+comparison,p_value,p_adjusted,cliff_delta,magnitude
+Seed_123 vs Seed_321,0.7553022259828115,1,0.04309715120525932,negligible
+Seed_123 vs Seed_995,0.7716980135382119,1,-0.04017531044558072,negligible
+Seed_321 vs Seed_995,0.4645164552222037,1,-0.10007304601899197,negligible

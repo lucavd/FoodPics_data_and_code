@@ -1,0 +1,5 @@
+model,iqr,ratio,setup
+anthropic/claude-sonnet-4,0.9582146305330296,1,1pic
+anthropic/claude-sonnet-4,1.0534856733544185,1,3pics
+anthropic/claude-sonnet-4,1.1091518563674234,1,5pics
+anthropic/claude-opus-4,1.0101736908467966,1,stereo_2pics

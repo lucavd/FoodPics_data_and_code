@@ -1,0 +1,5 @@
+model,iqr,ratio,dataset
+openai/gpt-4.1-mini,0.9550090411855408,1,1ST SET - TEMP 00
+openai/gpt-4.1,0.9369313876138916,1,1ST SET - TEMP 03
+anthropic/claude-sonnet-4,0.9047403415182182,1,2ND SET
+openai/gpt-4.1,0.8154327397244394,1,3RD SET

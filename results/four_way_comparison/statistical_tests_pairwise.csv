@@ -1,0 +1,4 @@
+"Comparison","N_models","Mean_RMSLE_A","Mean_RMSLE_B","p_value","Cliffs_delta","Effect_size","Significant"
+"HQ vs HQ+Desc",9,0.547811852207867,0.515861372250525,0.0390625,0.481481481481481,"large","Yes"
+"HQ vs Nutrition5k",9,0.547811852207867,0.615992623544926,0.01953125,-0.580246913580247,"large","Yes"
+"HQ+Desc vs Nutrition5k",9,0.515861372250525,0.615992623544926,0.01171875,-0.851851851851852,"large","Yes"
